@@ -93,7 +93,7 @@ ramzfort --help
 
 > **Note:** RamzFort automatically installs its required dependencies during installation. To install the development dependencies, use the following command.
 
-```
+```bash
 python -m pip install -e ".[dev]"
 ```
 
